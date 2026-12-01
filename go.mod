@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/gokeepachangelog instead.
 module github.com/xmidt-org/gokeepachangelog
 
 go 1.24
