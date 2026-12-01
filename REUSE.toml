@@ -1,0 +1,16 @@
+version = 1
+SPDX-PackageName = "gokeepachangelog"
+SPDX-PackageSupplier = "John Bass <johnbass1017@yahoo.com>"
+SPDX-PackageDownloadLocation = "https://github.com/xmidt-org/gokeepachangelog"
+
+[[annotations]]
+path = ["go.**", "NOTICE", "**.md", ".whitesource", ".gitignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "SPDX-FileCopyrightText: 2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = "changelog_test.go"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "SPDX-FileCopyrightText: 2025 Comcast Cable Communications Management, LLC"
+SPDX-License-Identifier = "Apache-2.0"
